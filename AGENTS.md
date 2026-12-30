@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Use TanStack Start with the home route as a Persian mobile app; keep interactive presentation in `src/components/noroyesh` for a clear separation from routing.
+- This request is a design-only preview: use explicitly identified demonstration data in memory and do not call or modify the supplied production Worker, authentication, or admin service.
