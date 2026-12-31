@@ -6,5 +6,9 @@
 - Live accounts, admin management, rewards, votes and support delivery remain outside this design-only preview; the supplied Worker is not modified or called.
 
 ## Compact-layout proposals
-- [x] Deliver and inspect five static screen proposals without changing the app.
-- [ ] Apply the revised layout only after Ali approves the images.
+- Image proposals were discontinued at Ali’s request.
+- [x] Apply compact games, league and profile layouts while preserving the current theme.
+- [x] Add participation tab and move the demonstration poll with a financial summary.
+- [x] Check primary actions above the fold and all five tabs on mobile and desktop.
+
+- Actual contribution/expense totals and official social links await information from Ali; no values or destinations are invented.
